@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\bin",
+    "\\bin\\Debug",
+    "\\bin\\Debug\\net8.0-windows",
+    "\\bin\\Debug\\net8.0-windows\\ffmpeg",
+    "\\bin\\Release",
+    "\\obj",
+    "\\obj\\Debug",
+    "\\obj\\Debug\\net8.0-windows"
+  ],
+  "SelectedNode": "\\Form1.Designer.cs",
+  "PreviewInSolutionExplorer": false
+}

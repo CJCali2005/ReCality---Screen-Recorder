@@ -1,0 +1,7 @@
+C:\Users\py50tsk\Desktop\ReCality.pdb
+C:\Users\py50tsk\Desktop\D3DCompiler_47_cor3.dll
+C:\Users\py50tsk\Desktop\PenImc_cor3.dll
+C:\Users\py50tsk\Desktop\PresentationNative_cor3.dll
+C:\Users\py50tsk\Desktop\vcruntime140_cor3.dll
+C:\Users\py50tsk\Desktop\wpfgfx_cor3.dll
+C:\Users\py50tsk\Desktop\ReCality.exe

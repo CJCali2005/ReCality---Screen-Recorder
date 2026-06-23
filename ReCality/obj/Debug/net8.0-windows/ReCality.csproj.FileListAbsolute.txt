@@ -1,0 +1,16 @@
+C:\Users\py50tsk\Desktop\ReCality\ReCality\bin\Debug\net8.0-windows\ReCality.exe
+C:\Users\py50tsk\Desktop\ReCality\ReCality\bin\Debug\net8.0-windows\ReCality.deps.json
+C:\Users\py50tsk\Desktop\ReCality\ReCality\bin\Debug\net8.0-windows\ReCality.runtimeconfig.json
+C:\Users\py50tsk\Desktop\ReCality\ReCality\bin\Debug\net8.0-windows\ReCality.dll
+C:\Users\py50tsk\Desktop\ReCality\ReCality\bin\Debug\net8.0-windows\ReCality.pdb
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.Form1.resources
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.csproj.GenerateResource.cache
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.AssemblyInfoInputs.cache
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.AssemblyInfo.cs
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.csproj.CoreCompileInputs.cache
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.dll
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\refint\ReCality.dll
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.pdb
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ReCality.genruntimeconfig.cache
+C:\Users\py50tsk\Desktop\ReCality\ReCality\obj\Debug\net8.0-windows\ref\ReCality.dll

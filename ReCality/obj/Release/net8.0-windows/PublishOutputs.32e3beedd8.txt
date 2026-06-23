@@ -1,0 +1,5 @@
+C:\Users\py50tsk\Desktop\ReCality.exe
+C:\Users\py50tsk\Desktop\ReCality.dll
+C:\Users\py50tsk\Desktop\ReCality.deps.json
+C:\Users\py50tsk\Desktop\ReCality.runtimeconfig.json
+C:\Users\py50tsk\Desktop\ReCality.pdb
